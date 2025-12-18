@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="صُنّاع الأمل - مبادرة طلابية لدعم وتمكين ذوي الهمم في كلية الآداب - جامعة المنوفية">
+    <meta name="keywords" content="ذوي الهمم, دعم, تمكين, جامعة المنوفية, مبادرة طلابية, الذكاء الاصطناعي">
+    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
+    <title>صُنّاع الأمل - مبادرة طلابية لدعم ذوي الهمم</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!-- شاشة التحميل -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader">
+            <div class="loader-heart"></div>
+            <div class="loader-text">صُنّاع الأمل</div>
+        </div>
+    </div>
+
+    <!-- شريط التنقل -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <div class="heart-icon"></div>
+                </div>
+                <span>صُنّاع الأمل</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link">عن المبادرة</a></li>
+                <li><a href="#services" class="nav-link">الخدمات</a></li>
+                <li><a href="#ai-tools" class="nav-link">أدوات الذكاء الاصطناعي</a></li>
+                <li><a href="#activities" class="nav-link">الأنشطة</a></li>
+                <li><a href="#videos" class="nav-link">الفيديوهات</a></li>
+                <li><a href="#testimonials" class="nav-link">قصص النجاح</a></li>
+                <li><a href="#volunteer" class="nav-link">التطوع</a></li>
+                <li><a href="#contact" class="nav-link">التواصل</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=1920');"></div>
+            <div class="hero-overlay"></div>
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">صُنّاع الأمل</h1>
+                <p class="hero-subtitle">مبادرة طلابية لدعم وتمكين ذوي الهمم</p>
+                <p class="hero-description">
+                    نسعى لتعزيز دمج ومشاركة ذوي الهمم الفعّالة في الحياة الجامعية بكلية الآداب - جامعة المنوفية من خلال برامج متكاملة وتقنيات حديثة
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">طالب مستفيد</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">برنامج تدريبي</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="200">0</div>
+                        <div class="stat-label">متطوع نشط</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="95">0</div>
+                        <div class="stat-label">نسبة الرضا %</div>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">تعرف علينا</a>
+                    <a href="#volunteer" class="btn btn-secondary">انضم إلينا</a>
+                    <a href="#videos" class="btn btn-outline">📺 شاهد الفيديوهات</a>
+                </div>
+            </div>
+            <div class="hero-animations">
+                <div class="wheelchair-icon">
+                    <div class="wheel wheel-1"></div>
+                    <div class="wheel wheel-2"></div>
+                    <div class="seat"></div>
+                    <div class="backrest"></div>
+                    <div class="armrest armrest-1"></div>
+                    <div class="armrest armrest-2"></div>
+                </div>
+                <div class="walking-stick">
+                    <div class="stick"></div>
+                    <div class="handle"></div>
+                </div>
+                <div class="sign-language">
+                    <div class="hand">
+                        <div class="palm"></div>
+                        <div class="finger finger-1"></div>
+                        <div class="finger finger-2"></div>
+                        <div class="finger finger-3"></div>
+                        <div class="finger finger-4"></div>
+                        <div class="thumb"></div>
+                    </div>
+                </div>
+                <div class="support-hands">
+                    <div class="hand-1"></div>
+                    <div class="hand-2"></div>
+                    <div class="heart-between"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- عن المبادرة -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">عن المبادرة</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">نؤمن بأن التنوع قوة وأن كل فرد له دور مهم في المجتمع</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon vision-icon"></div>
+                    <h3>رؤيتنا</h3>
+                    <p>أن نكون المبادرة الرائدة في دعم وتمكين ذوي الهمم داخل الجامعة، وأن نساهم في بناء مجتمع جامعي شامل ومتكامل يحتضن الجميع ويوفر فرصاً متساوية للنجاح والتميز.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon mission-icon"></div>
+                    <h3>رسالتنا</h3>
+                    <p>نعمل على توفير بيئة جامعية داعمة ومحفزة لذوي الهمم من خلال البرامج التعليمية المتخصصة، الأنشطة الاجتماعية الهادفة، والخدمات المساندة المتطورة، مع الاستفادة من أحدث تقنيات الذكاء الاصطناعي.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon values-icon"></div>
+                    <h3>قيمنا</h3>
+                    <p>الاحترام، المساواة، التضامن، الإبداع، والعمل الجماعي. نؤمن بأن التنوع قوة وأن كل فرد له دور مهم في المجتمع. نلتزم بالشفافية والمهنية في كل ما نقدمه.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الخدمات والبرامج -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">خدماتنا وبرامجنا</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">برامج متكاملة لدعم وتمكين ذوي الهمم - اضغط على أي خدمة لمعرفة التفاصيل الكاملة والصور</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="academic">
+                    <div class="service-icon education-icon"></div>
+                    <h3>الدعم الأكاديمي</h3>
+                    <p>نوفر خدمات الدعم الأكاديمي المتخصصة بما يشمل المساعدة في المذاكرة والتحضير للامتحانات وتوفير المواد التعليمية بصيغ مناسبة.</p>
+                    <div class="service-stats-mini">
+                        <span>📚 200+ طالب</span>
+                        <span>✅ 95% نجاح</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('academic')">اعرف المزيد والصور 📸</button>
+                </div>
+                <div class="service-card" data-service="accessibility">
+                    <div class="service-icon accessibility-icon"></div>
+                    <h3>تسهيل الوصول</h3>
+                    <p>نعمل على تحسين إمكانية الوصول في الحرم الجامعي وتوفير الأدوات والتقنيات المساعدة اللازمة للطلاب ذوي الهمم.</p>
+                    <div class="service-stats-mini">
+                        <span>🏢 15 مبنى</span>
+                        <span>♿ 30 مصعد</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('accessibility')">اعرف المزيد والصور 📸</button>
+                </div>
+                <div class="service-card" data-service="counseling">
+                    <div class="service-icon counseling-icon"></div>
+                    <h3>الإرشاد النفسي</h3>
+                    <p>نقدم خدمات الإرشاد النفسي والاجتماعي لمساعدة الطلاب على التكيف مع البيئة الجامعية وتطوير مهاراتهم الشخصية.</p>
+                    <div class="service-stats-mini">
+                        <span>💬 100+ جلسة</span>
+                        <span>😊 90% رضا</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('counseling')">اعرف المزيد والصور 📸</button>
+                </div>
+                <div class="service-card" data-service="training">
+                    <div class="service-icon training-icon"></div>
+                    <h3>التدريب المهني</h3>
+                    <p>نوفر برامج تدريبية متخصصة لتنمية المهارات المهنية والتقنية التي تساعد في الإعداد لسوق العمل.</p>
+                    <div class="service-stats-mini">
+                        <span>💼 30 دورة</span>
+                        <span>🎯 70% توظيف</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('training')">اعرف المزيد والصور 📸</button>
+                </div>
+                <div class="service-card" data-service="social">
+                    <div class="service-icon social-icon"></div>
+                    <h3>الأنشطة الاجتماعية</h3>
+                    <p>ننظم فعاليات وأنشطة اجتماعية متنوعة تهدف إلى تعزيز التفاعل والاندماج بين جميع الطلاب.</p>
+                    <div class="service-stats-mini">
+                        <span>🎉 20+ فعالية</span>
+                        <span>👥 300 مشارك</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('social')">اعرف المزيد والصور 📸</button>
+                </div>
+                <div class="service-card" data-service="technology">
+                    <div class="service-icon technology-icon"></div>
+                    <h3>التكنولوجيا المساعدة</h3>
+                    <p>نوفر الأدوات والبرامج التكنولوجية المساعدة التي تسهل عملية التعلم والمشاركة في الأنشطة الجامعية.</p>
+                    <div class="service-stats-mini">
+                        <span>💻 50+ جهاز</span>
+                        <span>🔧 20 برنامج</span>
+                    </div>
+                    <button class="btn-details" onclick="showServiceDetails('technology')">اعرف المزيد والصور 📸</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- أدوات الذكاء الاصطناعي -->
+    <section id="ai-tools" class="ai-tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أدوات الذكاء الاصطناعي لذوي الهمم</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">تقنيات حديثة لتعزيز الاستقلالية وتحسين جودة الحياة</p>
+            </div>
+            
+            <div class="ai-tools-grid">
+                <div class="ai-tool-card">
+                    <div class="tool-icon">🔊</div>
+                    <h3>قارئات الشاشة والمساعدات البصرية</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>JAWS</strong> - قارئ شاشة متقدم للويندوز يوفر تجربة تصفح كاملة مع دعم عربي ممتاز</li>
+                            <li><strong>NVDA</strong> - قارئ شاشة مجاني ومفتوح المصدر بدعم عربي ممتاز وتحديثات مستمرة</li>
+                            <li><strong>VoiceOver</strong> - قارئ شاشة مدمج في أجهزة Apple بأداء عالي وسهولة استخدام</li>
+                            <li><strong>TalkBack</strong> - قارئ شاشة لأجهزة Android مع إيماءات سهلة وتخصيص كامل</li>
+                            <li><strong>Seeing AI</strong> - تطبيق من Microsoft يصف المحيط والنصوص والأشخاص بالذكاء الاصطناعي</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.freedomscientific.com/products/software/jaws/" target="_blank" class="tool-link">تعرف على JAWS</a>
+                            <a href="https://www.nvaccess.org/" target="_blank" class="tool-link">تحميل NVDA</a>
+                            <a href="https://www.microsoft.com/en-us/ai/seeing-ai" target="_blank" class="tool-link">Seeing AI</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-tool-card">
+                    <div class="tool-icon">🎤</div>
+                    <h3>التعرف على الصوت والتحكم الصوتي</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>Dragon NaturallySpeaking</strong> - برنامج احترافي لتحويل الصوت إلى نص بدقة عالية تصل لـ 99%</li>
+                            <li><strong>Google Assistant</strong> - مساعد صوتي ذكي يدعم العربية ويتحكم في الأجهزة المنزلية</li>
+                            <li><strong>Amazon Alexa</strong> - التحكم الصوتي في الأجهزة المنزلية والمهام اليومية بسهولة</li>
+                            <li><strong>Apple Siri</strong> - مساعد صوتي متطور لأجهزة Apple مع دعم عربي وذكاء متقدم</li>
+                            <li><strong>Windows Speech Recognition</strong> - التعرف على الصوت المدمج في Windows مجاناً</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.nuance.com/dragon.html" target="_blank" class="tool-link">موقع Dragon</a>
+                            <a href="https://assistant.google.com/" target="_blank" class="tool-link">Google Assistant</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-tool-card">
+                    <div class="tool-icon">📖</div>
+                    <h3>تحويل النص إلى كلام</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>NaturalReader</strong> - تحويل النصوص إلى صوت طبيعي بلغات متعددة وأصوات واقعية</li>
+                            <li><strong>Speechify</strong> - قراءة الكتب والمقالات بصوت عالٍ مع سرعات متغيرة وتخصيص كامل</li>
+                            <li><strong>Voice Dream Reader</strong> - قارئ متقدم للنصوص مع تخصيص كامل ودعم جميع الصيغ</li>
+                            <li><strong>Read&Write</strong> - أداة شاملة لدعم القراءة والكتابة مع قاموس مدمج ومترجم</li>
+                            <li><strong>Kurzweil 3000</strong> - برنامج تعليمي شامل للطلاب ذوي صعوبات التعلم</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.naturalreaders.com/" target="_blank" class="tool-link">تجربة NaturalReader</a>
+                            <a href="https://speechify.com/" target="_blank" class="tool-link">تحميل Speechify</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-tool-card">
+                    <div class="tool-icon">♿</div>
+                    <h3>مساعدات الحركة والتنقل</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>الكراسي المتحركة الذكية</strong> - مزودة بنظام ملاحة AI وتجنب العوائق تلقائياً</li>
+                            <li><strong>الهياكل الخارجية الروبوتية</strong> - لتحسين الحركة واستعادة القدرة على المشي</li>
+                            <li><strong>BlindSquare</strong> - تطبيق ملاحة للمكفوفين يصف المحيط والأماكن القريبة</li>
+                            <li><strong>Be My Eyes</strong> - ربط المكفوفين بمتطوعين مبصرين عبر الفيديو للمساعدة الفورية</li>
+                            <li><strong>Aira</strong> - خدمة مساعدة بصرية احترافية عن بُعد على مدار الساعة</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.blindsquare.com/" target="_blank" class="tool-link">موقع BlindSquare</a>
+                            <a href="https://www.bemyeyes.com/" target="_blank" class="tool-link">تطبيق Be My Eyes</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-tool-card">
+                    <div class="tool-icon">💬</div>
+                    <h3>أجهزة التواصل البديل</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>Proloquo2Go</strong> - تطبيق AAC للتواصل مع رموز ونصوص قابلة للتخصيص بالكامل</li>
+                            <li><strong>TouchChat</strong> - تطبيق تواصل بديل شامل مع مكتبة رموز ضخمة</li>
+                            <li><strong>Predictable</strong> - لوحة مفاتيح تنبؤية متقدمة تسرع الكتابة بنسبة 300%</li>
+                            <li><strong>Ava</strong> - ترجمة فورية للمحادثات للصم وضعاف السمع بدقة عالية</li>
+                            <li><strong>Google Live Transcribe</strong> - نسخ فوري للمحادثات بدقة عالية ودعم 80+ لغة</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.assistiveware.com/products/proloquo2go" target="_blank" class="tool-link">Proloquo2Go</a>
+                            <a href="https://www.ava.me/" target="_blank" class="tool-link">تطبيق Ava</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="ai-tool-card">
+                    <div class="tool-icon">🎓</div>
+                    <h3>أدوات تعليمية ذكية</h3>
+                    <div class="tool-content">
+                        <ul>
+                            <li><strong>Grammarly</strong> - مساعد الكتابة بالذكاء الاصطناعي لتحسين الإملاء والنحو والأسلوب</li>
+                            <li><strong>Microsoft Learning Tools</strong> - أدوات تعليمية متكاملة في Office مع قارئ غامر</li>
+                            <li><strong>Ghotit</strong> - مدقق إملائي متخصص لذوي عسر القراءة والكتابة</li>
+                            <li><strong>MathTalk</strong> - إدخال المعادلات الرياضية المعقدة بالصوت بسهولة</li>
+                            <li><strong>Bookshare</strong> - مكتبة رقمية ضخمة للكتب الميسرة بصيغ متعددة</li>
+                        </ul>
+                        <div class="tool-links">
+                            <a href="https://www.grammarly.com/" target="_blank" class="tool-link">موقع Grammarly</a>
+                            <a href="https://www.microsoft.com/en-us/education/products/learning-tools" target="_blank" class="tool-link">Microsoft Learning Tools</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ai-benefits">
+                <h3>فوائد تقنيات الذكاء الاصطناعي</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🎯</div>
+                        <h4>التخصيص الشخصي</h4>
+                        <p>تتكيف التقنيات مع احتياجات كل مستخدم بشكل فردي وتتعلم من استخدامه</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🚀</div>
+                        <h4>تعزيز الاستقلالية</h4>
+                        <p>مساعدة المستخدمين على إنجاز المهام بشكل مستقل دون الحاجة لمساعدة مستمرة</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">💡</div>
+                        <h4>تحسين التواصل</h4>
+                        <p>تسهيل التفاعل والمشاركة الاجتماعية الفعالة مع الآخرين</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📚</div>
+                        <h4>الوصول للتعليم</h4>
+                        <p>فرص تعليمية متساوية ومتاحة للجميع بغض النظر عن القدرات</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأنشطة والفعاليات -->
+    <section id="activities" class="activities">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">أنشطتنا وفعالياتنا</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">برامج متنوعة لتنمية المهارات وتعزيز الاندماج - اضغط لمشاهدة الصور والتفاصيل</p>
+            </div>
+            <div class="activities-content">
+                <div class="activity-item" data-activity="workshops">
+                    <div class="activity-icon workshop-icon"></div>
+                    <div class="activity-text">
+                        <h3>ورش العمل التدريبية</h3>
+                        <p>نقوم بتنظيم ورش عمل متخصصة في مختلف المجالات لتنمية مهارات ذوي الهمم وتأهيلهم للمشاركة الفعّالة في المجتمع.</p>
+                        <div class="activity-stats-mini">
+                            <span>🎨 150+ مشارك</span>
+                            <span>📅 25 ورشة</span>
+                            <span>⭐ 95% رضا</span>
+                        </div>
+                        <button class="btn-details" onclick="showActivityDetails('workshops')">شاهد التفاصيل والصور 📸</button>
+                    </div>
+                </div>
+                <div class="activity-item" data-activity="events">
+                    <div class="activity-icon event-icon"></div>
+                    <div class="activity-text">
+                        <h3>الفعاليات التوعوية</h3>
+                        <p>ننظم فعاليات توعوية للمجتمع الجامعي حول قضايا ذوي الهمم وأهمية الدمج والمساواة في الفرص.</p>
+                        <div class="activity-stats-mini">
+                            <span>👥 1000+ حضور</span>
+                            <span>📢 15 محاضرة</span>
+                            <span>🎪 5 معارض</span>
+                        </div>
+                        <button class="btn-details" onclick="showActivityDetails('events')">شاهد التفاصيل والصور 📸</button>
+                    </div>
+                </div>
+                <div class="activity-item" data-activity="sports">
+                    <div class="activity-icon sports-icon"></div>
+                    <div class="activity-text">
+                        <h3>الأنشطة الرياضية</h3>
+                        <p>نشجع على ممارسة الرياضة من خلال تنظيم مسابقات وأنشطة رياضية مناسبة لذوي الهمم.</p>
+                        <div class="activity-stats-mini">
+                            <span>⚽ 50+ رياضي</span>
+                            <span>🏆 5 ميداليات</span>
+                            <span>🎯 8 بطولات</span>
+                        </div>
+                        <button class="btn-details" onclick="showActivityDetails('sports')">شاهد التفاصيل والصور 📸</button>
+                    </div>
+                </div>
+                <div class="activity-item" data-activity="cultural">
+                    <div class="activity-icon cultural-icon"></div>
+                    <div class="activity-text">
+                        <h3>الأنشطة الثقافية</h3>
+                        <p>نقوم بتنظيم أنشطة ثقافية وفنية متنوعة تتيح لذوي الهمم التعبير عن أنفسهم وإبراز مواهبهم.</p>
+                        <div class="activity-stats-mini">
+                            <span>🎭 150+ فنان</span>
+                            <span>🖼️ 12 معرض</span>
+                            <span>🎬 8 عروض</span>
+                        </div>
+                        <button class="btn-details" onclick="showActivityDetails('cultural')">شاهد التفاصيل والصور 📸</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم الفيديوهات التعليمية -->
+    <section id="videos" class="videos-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">فيديوهات تعليمية وملهمة</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">مجموعة من الفيديوهات المختارة حول دعم ذوي الهمم وأدوات الذكاء الاصطناعي - اضغط على أي فيديو لمشاهدته داخل الموقع</p>
+            </div>
+            <div class="videos-grid">
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="mJIuMcGGrw4" data-title="التعامل مع ذوي الاحتياجات الخاصة">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: التعامل مع ذوي الاحتياجات الخاصة">
+                            <img src="https://i.ytimg.com/vi/mJIuMcGGrw4/hqdefault.jpg" alt="مصغرة: التعامل مع ذوي الاحتياجات الخاصة">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>التعامل مع ذوي الاحتياجات الخاصة</h3>
+                    <p>شرح عملي لكيفية التعامل والاندماج مع الأشخاص ذوي الاحتياجات الخاصة</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="GRi84Se44A8" data-title="فيلم عن ذوي الإحتياجات الخاصة">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: فيلم عن ذوي الإحتياجات الخاصة">
+                            <img src="https://i.ytimg.com/vi/GRi84Se44A8/hqdefault.jpg" alt="مصغرة: فيلم عن ذوي الإحتياجات الخاصة">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>فيلم عن ذوي الإحتياجات الخاصة</h3>
+                    <p>فيلم توعوي يسلط الضوء على حياة وتحديات ذوي الإحتياجات الخاصة</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="hTpBsCOlbhs" data-title="فيديو تعريفي عن التكنولوجيا المساعدة لذوي الهمم">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: فيديو تعريفي عن التكنولوجيا المساعدة لذوي الهمم">
+                            <img src="https://i.ytimg.com/vi/hTpBsCOlbhs/hqdefault.jpg" alt="مصغرة: فيديو تعريفي عن التكنولوجيا المساعدة لذوي الهمم">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>فيديو تعريفي عن التكنولوجيا المساعدة لذوي الهمم</h3>
+                    <p>استعراض شامل لأحدث التقنيات المساعدة وكيفية استخدامها لتحسين جودة الحياة</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="eFeCqm5I218" data-title="التمييز ضد ذوي الاحتياجات الخاصة">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: التمييز ضد ذوي الاحتياجات الخاصة">
+                            <img src="https://i.ytimg.com/vi/eFeCqm5I218/hqdefault.jpg" alt="مصغرة: التمييز ضد ذوي الاحتياجات الخاصة">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>التمييز ضد ذوي الاحتياجات الخاصة</h3>
+                    <p>مناقشة مهمة حول أشكال التمييز وكيفية محاربتها لبناء مجتمع أكثر عدالة</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="OFurPOv_hC8" data-title="فيديو مساعدة الاطفال ذوي الاحتياجات الخاصة ⚡️🤍">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: فيديو مساعدة الاطفال ذوي الاحتياجات الخاصة ⚡️🤍">
+                            <img src="https://i.ytimg.com/vi/OFurPOv_hC8/hqdefault.jpg" alt="مصغرة: فيديو مساعدة الاطفال ذوي الاحتياجات الخاصة ⚡️🤍">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>فيديو مساعدة الاطفال ذوي الاحتياجات الخاصة ⚡️🤍</h3>
+                    <p>دليل عملي لكيفية دعم ومساعدة الأطفال ذوي الاحتياجات الخاصة بطرق فعالة</p>
+                </div>
+                <div class="video-card">
+                    <div class="video-wrapper" data-video-id="L7_r5KCl2bA" data-title="فيديو أصول تقديم مساعدة للأشخاص ذوي الإعاقة">
+                        <button class="video-thumb" aria-label="تشغيل الفيديو: فيديو أصول تقديم مساعدة للأشخاص ذوي الإعاقة">
+                            <img src="https://i.ytimg.com/vi/L7_r5KCl2bA/hqdefault.jpg" alt="مصغرة: فيديو أصول تقديم مساعدة للأشخاص ذوي الإعاقة">
+                            <span class="play-button">▶</span>
+                        </button>
+                    </div>
+                    <h3>فيديو أصول تقديم مساعدة للأشخاص ذوي الإعاقة</h3>
+                    <p>الطرق الصحيحة والمهذبة لتقديم المساعدة للأشخاص ذوي الإعاقة مع احترام كرامتهم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قصص النجاح -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">قصص النجاح</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">شهادات حقيقية من المستفيدين من المبادرة</p>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👨‍🎓</div>
+                    <p class="testimonial-text">"مبادرة صُنّاع الأمل غيرت حياتي تماماً. الدعم الأكاديمي والنفسي الذي تلقيته ساعدني على تحقيق التفوق الدراسي والثقة بالنفس."</p>
+                    <h4 class="testimonial-name">أحمد محمد</h4>
+                    <p class="testimonial-role">طالب - قسم اللغة العربية</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👩‍🎓</div>
+                    <p class="testimonial-text">"الأنشطة الثقافية والورش الفنية أتاحت لي فرصة التعبير عن موهبتي. الآن أشارك في معارض فنية وأشعر بالإنجاز."</p>
+                    <h4 class="testimonial-name">فاطمة علي</h4>
+                    <p class="testimonial-role">طالبة - قسم الفلسفة</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar">👨‍💼</div>
+                    <p class="testimonial-text">"برامج التدريب المهني والتوظيف ساعدتني في الحصول على وظيفة مناسبة. المبادرة فتحت لي أبواب المستقبل."</p>
+                    <h4 class="testimonial-name">محمود حسن</h4>
+                    <p class="testimonial-role">خريج - قسم المكتبات</p>
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التطوع والمشاركة -->
+    <section id="volunteer" class="volunteer">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">انضم إلينا</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="volunteer-content">
+                <div class="volunteer-text">
+                    <h3>كن جزءاً من التغيير</h3>
+                    <p>نرحب بجميع الطلاب والمتطوعين الذين يرغبون في المساهمة في دعم ذوي الهمم. معاً يمكننا صنع الفرق وبناء مجتمع جامعي أكثر شمولية وعدالة.</p>
+                    
+                    <div class="volunteer-ways">
+                        <div class="volunteer-way">
+                            <div class="way-icon volunteer-support-icon"></div>
+                            <h4>التطوع في الأنشطة</h4>
+                            <p>شارك في تنظيم وتنفيذ الأنشطة والفعاليات المختلفة</p>
+                        </div>
+                        <div class="volunteer-way">
+                            <div class="way-icon mentor-icon"></div>
+                            <h4>الإرشاد الأكاديمي</h4>
+                            <p>ساعد زملاءك في المواد الدراسية والأنشطة الأكاديمية</p>
+                        </div>
+                        <div class="volunteer-way">
+                            <div class="way-icon community-icon"></div>
+                            <h4>التوعية المجتمعية</h4>
+                            <p>شارك في نشر الوعي حول قضايا ذوي الهمم</p>
+                        </div>
+                    </div>
+                    
+                    <div class="volunteer-form">
+                        <h4>سجل اهتمامك بالتطوع</h4>
+                        <form class="contact-form" id="volunteerForm">
+                            <input type="text" name="name" placeholder="الاسم الكامل" required>
+                            <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                            <input type="tel" name="phone" placeholder="رقم الهاتف" required>
+                            <select name="field" required>
+                                <option value="">اختر مجال التطوع</option>
+                                <option value="activities">الأنشطة والفعاليات</option>
+                                <option value="academic">الدعم الأكاديمي</option>
+                                <option value="awareness">التوعية</option>
+                                <option value="technical">الدعم التقني</option>
+                            </select>
+                            <textarea name="message" placeholder="رسالتك (اختياري)" rows="3"></textarea>
+                            <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">تواصل معنا</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon location-icon"></div>
+                        <div class="contact-text">
+                            <h4>العنوان</h4>
+                            <p>كلية الآداب - جامعة المنوفية<br>قسم المكتبات والمعلومات<br>شبين الكوم - المنوفية</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon phone-icon"></div>
+                        <div class="contact-text">
+                            <h4>الهاتف</h4>
+                            <p>048-2235555<br>048-2235556</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon email-icon"></div>
+                        <div class="contact-text">
+                            <h4>البريد الإلكتروني</h4>
+                            <p><a href="/cdn-cgi/l/email-protection#c5acaba3aa85adaab5a0a8a4aea0b7b6eba0a1b0eba0a2"><span class="__cf_email__" data-cfemail="8de4e3ebe2cde5e2fde8e0ece6e8fffea3e8e9f8a3e8ea">[email&#160;protected]</span></a><br><a href="/cdn-cgi/l/email-protection#c6b5b3b6b6a9b4b286aea9b6a3aba7ada3b4b5e8a3a2b3e8a3a1"><span class="__cf_email__" data-cfemail="04777174746b7670446c6b746169656f6176772a6160712a6163">[email&#160;protected]</span></a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon time-icon"></div>
+                        <div class="contact-text">
+                            <h4>ساعات العمل</h4>
+                            <p>الأحد - الخميس: 8:00 ص - 4:00 م<br>الجمعة - السبت: مغلق</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <h3>أرسل لنا رسالة</h3>
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" name="name" placeholder="الاسم الكامل" required>
+                        <input type="email" name="email" placeholder="البريد الإلكتروني" required>
+                        <input type="text" name="subject" placeholder="الموضوع" required>
+                        <textarea name="message" placeholder="رسالتك" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <div class="heart-icon"></div>
+                        </div>
+                        <span>صُنّاع الأمل</span>
+                    </div>
+                    <p>مبادرة طلابية لدعم وتمكين ذوي الهمم في كلية الآداب - جامعة المنوفية. نسعى لبناء مجتمع جامعي شامل يحتضن الجميع.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">📷</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>روابط سريعة</h4>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#about">عن المبادرة</a></li>
+                        <li><a href="#services">الخدمات</a></li>
+                        <li><a href="#ai-tools">أدوات الذكاء الاصطناعي</a></li>
+                        <li><a href="#activities">الأنشطة</a></li>
+                        <li><a href="#videos">الفيديوهات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>تواصل معنا</h4>
+                    <ul>
+                        <li>📍 كلية الآداب - جامعة المنوفية</li>
+                        <li>📞 048-2235555</li>
+                        <li>✉️ <a href="/cdn-cgi/l/email-protection#127b7c747d527a7d62777f73797760613c7776673c7775"><span class="__cf_email__" data-cfemail="ec85828a83ac84839c89818d87899e9fc2898899c2898b">[email&#160;protected]</span></a></li>
+                        <li>🌐 www.hopemakers.edu.eg</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>فريق العمل</h4>
+                    <ul>
+                        <li>👨‍💻 <strong>إعداد وتنفيذ:</strong> شهاب دعبس</li>
+                        <li>👩‍💻 <strong>المساهمون:</strong> سماء الخشن</li>
+                        <li>👩‍💻 <strong>المساهمون:</strong> فاطمة شريف</li>
+                        <li>🤖 <strong>بدعم من:</strong> تقنيات الذكاء الاصطناعي</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 صُنّاع الأمل - جميع الحقوق محفوظة | تم التطوير بواسطة فريق المبادرة بدعم من الذكاء الاصطناعي</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal للخدمات -->
+    <div id="serviceModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('serviceModal')">&times;</span>
+            <div id="serviceModalContent"></div>
+        </div>
+    </div>
+
+    <!-- Modal للأنشطة -->
+    <div id="activityModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal('activityModal')">&times;</span>
+            <div id="activityModalContent"></div>
+        </div>
+    </div>
+
+    <!-- زر العودة للأعلى -->
+    <button id="scrollToTop" class="scroll-to-top" onclick="scrollToTop()">
+        ⬆️
+    </button>
+
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="./script.js"></script>
+</body>
+
+</html>
